@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.panoramastudio.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraAccessor",
+    "GameRendererAccessor",
+    "GameRendererFovMixin",
+    "IrisProgramUniformsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.panoramastudio.capture.CaptureGeometryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-24T04:49:21.810Z" hostname="Susies-MacBook-Air.local" time="0.016">
+  <properties/>
+  <testcase name="preservesTheRenderCapAndTradesOnlyExcessSupersampling()" classname="dev.panoramastudio.capture.CaptureGeometryTest" time="0.007"/>
+  <testcase name="keepsTheCenterCropSymmetricalForOddCustomSizes()" classname="dev.panoramastudio.capture.CaptureGeometryTest" time="0.0"/>
+  <testcase name="addsOverscanWhenThereIsRenderHeadroom()" classname="dev.panoramastudio.capture.CaptureGeometryTest" time="0.001"/>
+  <testcase name="rejectsDimensionsBeyondTheRenderCap()" classname="dev.panoramastudio.capture.CaptureGeometryTest" time="0.0"/>
+  <testcase name="keepsAFullResolutionCenterCropAtOneTimesSupersampling()" classname="dev.panoramastudio.capture.CaptureGeometryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
