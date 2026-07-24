@@ -8,6 +8,7 @@
     "Panorama Studio contributors"
   ],
   "license": "MIT",
+  "icon": "assets/panorama_studio/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
@@ -38,5 +39,10 @@
     "voxy": "*",
     "distanthorizons": "*",
     "entityculling": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "update_checker": true
+    }
   }
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.panoramastudio.image.CubemapStitcherTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-24T04:49:21.870Z" hostname="Susies-MacBook-Air.local" time="0.194">
+<testsuite name="dev.panoramastudio.image.CubemapStitcherTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-24T05:51:01.936Z" hostname="Susies-MacBook-Air.local" time="0.181">
   <properties/>
-  <testcase name="createsFourByTwoFaceEquirectangularImage()" classname="dev.panoramastudio.image.CubemapStitcherTest" time="0.189"/>
+  <testcase name="createsFourByTwoFaceEquirectangularImage()" classname="dev.panoramastudio.image.CubemapStitcherTest" time="0.179"/>
   <testcase name="rejectsMismatchedOrNonSquareFaces()" classname="dev.panoramastudio.image.CubemapStitcherTest" time="0.001"/>
   <testcase name="mapsCardinalDirectionsAndPolesToTheirFaces()" classname="dev.panoramastudio.image.CubemapStitcherTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>

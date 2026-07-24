@@ -50,6 +50,11 @@ processResources {
 	filesMatching("fabric.mod.json") {
 		expand "version": expandedModVersion
 	}
+
+	from("Panoramic Studio.png") {
+		into "assets/panorama_studio"
+		rename { "icon.png" }
+	}
 }
 
 tasks.withType(JavaCompile).configureEach {

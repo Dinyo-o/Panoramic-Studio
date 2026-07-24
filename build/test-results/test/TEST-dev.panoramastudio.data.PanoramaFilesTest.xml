@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.panoramastudio.data.PanoramaFilesTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-07-24T04:49:21.832Z" hostname="Susies-MacBook-Air.local" time="0.011">
+<testsuite name="dev.panoramastudio.data.PanoramaFilesTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-07-24T05:51:01.870Z" hostname="Susies-MacBook-Air.local" time="0.008">
   <properties/>
   <testcase name="rejectsTheLibraryRootAndPathsOutsideIt()" classname="dev.panoramastudio.data.PanoramaFilesTest" time="0.006"/>
-  <testcase name="deletesOnlyTheSelectedCaptureFolder()" classname="dev.panoramastudio.data.PanoramaFilesTest" time="0.004"/>
+  <testcase name="deletesOnlyTheSelectedCaptureFolder()" classname="dev.panoramastudio.data.PanoramaFilesTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

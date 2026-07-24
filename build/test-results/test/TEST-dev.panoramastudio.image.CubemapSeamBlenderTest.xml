@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.panoramastudio.image.CubemapSeamBlenderTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-24T04:49:21.853Z" hostname="Susies-MacBook-Air.local" time="0.017">
+<testsuite name="dev.panoramastudio.image.CubemapSeamBlenderTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-24T05:51:01.886Z" hostname="Susies-MacBook-Air.local" time="0.05">
   <properties/>
-  <testcase name="leavesInteriorPixelsUntouched()" classname="dev.panoramastudio.image.CubemapSeamBlenderTest" time="0.015"/>
-  <testcase name="makesEveryThreeFaceCornerIdentical()" classname="dev.panoramastudio.image.CubemapSeamBlenderTest" time="0.001"/>
-  <testcase name="makesAllTwelveEdgePairsIdenticalWithTheRequiredOrientation()" classname="dev.panoramastudio.image.CubemapSeamBlenderTest" time="0.0"/>
+  <testcase name="leavesInteriorPixelsUntouched()" classname="dev.panoramastudio.image.CubemapSeamBlenderTest" time="0.049"/>
+  <testcase name="makesEveryThreeFaceCornerIdentical()" classname="dev.panoramastudio.image.CubemapSeamBlenderTest" time="0.0"/>
+  <testcase name="makesAllTwelveEdgePairsIdenticalWithTheRequiredOrientation()" classname="dev.panoramastudio.image.CubemapSeamBlenderTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
