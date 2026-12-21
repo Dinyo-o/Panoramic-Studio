@@ -53,7 +53,7 @@ Enabling a new Panorama Studio pack deselects older packs carrying Panorama Stud
 
 Turn off **Auto-enable generated packs** if you only want the pack added to the resource-pack folder.
 
-## Known caveats
+## things that might have issues
 
 - High supersampling and heavy shader packs can use substantial VRAM. The internal render size is capped at 4096×4096.
 - Six readback buffers can be outstanding during the atomic burst. At the 4096×4096 cap this matches vanilla panorama capture's roughly 384 MiB of raw GPU staging data before overhead.
