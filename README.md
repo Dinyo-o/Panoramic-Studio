@@ -12,7 +12,7 @@ Panorama Studio is a client-side Fabric mod for Minecraft Java 1.21.11. It captu
 
 The mod is client-only and does not need to be installed on a server.
 
-## Use
+## How to use the mod
 
 1. Join a world or server.
 2. Press `J` to open Panorama Studio, or open **Mods → Panorama Studio** in Mod Menu.
